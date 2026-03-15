@@ -1,0 +1,17 @@
+{
+  "name": "playground",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite"
+  },
+  "dependencies": {
+    "@toy-stack/reactivity": "workspace:*",
+    "@toy-stack/vdom": "workspace:*",
+    "@toy-stack/router": "workspace:*"
+  },
+  "devDependencies": {
+    "vite": "^8.0.0",
+    "typescript": "^5.4.0"
+  }
+}
